@@ -1,82 +1,59 @@
+# [Admin Dashboards](https://app-generator.dev/admin-dashboards/)
 
-# [Admin Dashboards](https://www.admin-dashboards.com/)
+A curated list with **[Admin Dashboards](https://app-generator.dev/admin-dashboards/)** actively supported by the **[App-Generator](https://app-generator.dev/)** Platform. For newcomers, **Django** is a high-level Python Web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of Web development, so you can focus on writing your app without needing to reinvent the wheel. 
 
-**[Admin Dashboards](https://www.admin-dashboards.com/)** is an open-source project created to promote the work of freelancers and small agencies in front of **big sharks**, using content submitted by developers, a blazing fast site and best SEO practices to promote the content in first pages in all major search engines (Google, Bing & the gang) with $0 costs.
+> Provided by [App-Generator](https://app-generator.dev/) - **Helping entrepreneurs build products with continuous human support**
+ 
+<br />
+
+## [Django Rocket](https://app-generator.dev/product/rocket/django/) 
+
+A modern, modular Django boilerplate styled entirely with Rocket Design using Tailwind CSS and the Flowbite component library. This starter combines a utility-first frontend with an advanced Django backend setup, complete with Docker support and a custom CLI, allowing you to build and deploy highly optimized interfaces quickly.
+
+> **Product is available for subscribers ONLY** - See [Pricing](https://app-generator.dev/terms/).
+ 
+<br />
+
+![Django Rocket - Open-Source Django Starter styled with Tailwind](https://github.com/user-attachments/assets/d7527d5e-046c-4679-8f72-525290a5edd5)
+  
+<br />
+
+## [Django AdminLTE](https://app-generator.dev/product/adminlte/django/)
+
+A clean, modular Django boilerplate integrated with the AdminLTE (Bootstrap) Dashboard layout. This starter provides the foundational plumbing needed for a data-driven web app, allowing you to skip repetitive setup and focus on implementing features.
+
+> **Product is available for subscribers ONLY** - See [Pricing](https://app-generator.dev/terms/).
+ 
+<br />
+
+<img width="800" height="500" alt="Django AdminLTE - provided by App-Generator - Helping entrepreneurs build products with continuous human support" src="https://github.com/user-attachments/assets/bffc48bb-b9a1-41f8-a5b6-b22f60a417d4" />
 
 <br />
 
-## The motivation
+## [Django Datta Able](https://app-generator.dev/product/datta-able/django/)
 
-If you are a freelancer or a small startup, and you have in your portfolio an admin dashboard product, trying to promote it and sell it, can be challenging without a serious budget. The first page in Google for the keyword “admin dashboards” is full of well-positioned companies like ColorLib, WrapBootstrap, and other companies at the same level.
+A streamlined, modular Django boilerplate integrated with the lightweight Datta Able Dashboard and styled using standard Bootstrap components. This starter focuses on rendering speed and UI simplicity, handling the underlying backend structure so you can deploy application logic instantly.
+
+> **Product is available for subscribers ONLY** - See [Pricing](https://app-generator.dev/terms/).
+ 
+<br />
+
+<img width="800" height="500" alt="Django Datta Able - provided by App-Generator - Helping entrepreneurs build products with continuous human support" src="https://user-images.githubusercontent.com/51070104/170474361-a58da82b-fff9-4a59-81a8-7ab99f478f48.png" />
 
 <br />
 
-## The plan
 
-To get Google's attention, we need to pass this simple checklist:
+## [Django Berry Dashboard](https://app-generator.dev/product/berry-dashboard/django/)
 
-- A fast, well-structured website
-- Specific content
-- No bullshit or spam
-- Good referrals  
+A clean, modular Django boilerplate integrated with the modern Berry Dashboard layout and styled entirely using premium Bootstrap components. This starter handles the core architectural plumbing, allowing you to bypass repetitive configuration and jump straight to feature implementation.
 
+> **Product is available for subscribers ONLY** - See [Pricing](https://app-generator.dev/terms/).
+ 
 <br />
 
-## Implementation
-
-- The domain name **admin-dashboards.com**, match 100% the keyword we are targeting, .. **and it was free!**.
-
-- **The speed**. I was testing a few SSGs (Hugo, Gridsome, Jekkyl, Gatbsy) but the winner was [Ghost](https://ghost.org/) a free and open source blogging platform written in JavaScript and distributed under the MIT License, designed to simplify the process of online publishing for individual bloggers as well as online publications coded in Node.js, Ember.js.
-
-- **The website structure**:
-
-  - Categories are keywords related to the main website keyword `admin dashboard`. The winners (selected by the search volumes) are:
-  - `react dashboard` - 2.9k mo searches
-  - `vue dashboard` - 1k mo searches
-  - `angular dashboards` - 2.9k mo searches
-  - `flask dashboard` - 0.7k mo searches
-  - Products. Each dashboard will be listed in two places: as an item in the mother category, and as a single page, in the root of the website. See the website files structure bellow, for more information
-
-- **The content**: the information for each product will be curated to provide only relevant information to the audience. 
-
-- **The referrals** The Github repository was created to follow the domain signature. `github.com/admin-dashboards`. Also, the products, with a little bit of traction from the audience, will have a correspondent project on Github, on address `github.com/admin-dashboards/killer-dashboard`. Google loves this kind of s**t, and will rank the project better than others, because the information (keyword, content) is consistent, across multiple domains.
-
-```bash
-## Site structure
-
-<root>
-   |
-   |---/react-dashboards #category, with paginated items
-   |---/vue-dashboards   #category, with paginated items
-   |---/flask-dashboards #category, with paginated items
-   |
-   |   # bellow are products, listed directly in website root,
-   |   # using a SEO friendly URL
-   |   # If we have an admin dashboard named Killer Dashboard,
-   |   # coded by Alien Agency in React, the URL is
-   |   #
-   |   # react-dashboard-killer-dashboard-by-alien-agency  
-   |   #
-   |
-   /react-dashboard-killer-dashboard-by-alien-agency
-   |
-   /flask-dashboard-black-creative-tim
-   |
-   /react-dashboard-shards-lite
-   |
-   /flask-dashboard-black-creative-tim
-   |
-   | __________________________________
-```
-
-<br />
-
-## Latest Items
-
-- [React Templates](https://admin-dashboards.com/react-templates-open-source-and-free-2xv/) - Open-Source and Free
-- [Admin Dashboard - Svelte Notus](https://admin-dashboards.com/admin-dashboard-svelte-notus-free/)
+![Django Berry Dashboard - Open-Source Django Starter](https://user-images.githubusercontent.com/51070104/215728710-d1ee7fef-8153-402b-9741-371e1c01cd36.png)
 
 <br />
 
 ---
-[Admin Dashboards](https://www.admin-dashboards.com/) - open-source project.
+Provided by [App-Generator](https://app-generator.dev/) - **Helping entrepreneurs build products with continuous human support**
